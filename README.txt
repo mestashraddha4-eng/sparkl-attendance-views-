@@ -3,7 +3,7 @@ Monthly and Yearly Attendance Views
 
 Files:
 - SparkL_Task3_Subtask2_Attendance_Views.html : complete working prototype
-- task2_students_source.json : source student records with simulated attendance sample entries
+- task2_students_source.json : source student records with simulated attendance sample entries.
 
 Attendance view behavior:
 - Select a student and open the Attendance tab.
